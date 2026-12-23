@@ -2,39 +2,46 @@
 
 <img src="./assets/header.svg" alt="Oui — Building useful software" width="100%" />
 
-<br/>
+</div>
 
-[![Open source](https://img.shields.io/badge/OPEN%20SOURCE-161420?style=flat-square&logo=github&logoColor=B9A6FF)](https://github.com/Oui124?tab=repositories)
-[![Developer tools](https://img.shields.io/badge/DEVELOPER%20TOOLS-161420?style=flat-square&logo=visualstudiocode&logoColor=B9A6FF)](#what-i-build)
-[![AI & automation](https://img.shields.io/badge/AI%20%26%20AUTOMATION-161420?style=flat-square&logo=probot&logoColor=B9A6FF)](#what-i-build)
+## About me
+
+I'm **Oui**, an independent builder interested in AI, software development, and automation.
+
+I turn ideas into working products, experiment with new technologies, and enjoy making complex workflows simpler. My work spans web apps, desktop tools, browser extensions, and interactive experiences.
+
+## What I do
+
+| | |
+| --- | --- |
+| **AI & automation** | AI-assisted development, intelligent workflows, and task automation |
+| **Software development** | Web applications, desktop tools, integrations, and browser extensions |
+| **Product building** | Prototyping, testing, shipping, and improving practical software |
+| **Game development** | Gameplay prototypes and interactive experiences |
+
+## Languages I've worked with
+
+<div align="left">
+
+![TypeScript](https://img.shields.io/badge/TypeScript-171421?style=for-the-badge&logo=typescript&logoColor=77A8FF)
+![JavaScript](https://img.shields.io/badge/JavaScript-171421?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-171421?style=for-the-badge&logo=python&logoColor=FFD343)
+![Java](https://img.shields.io/badge/Java-171421?style=for-the-badge&logo=openjdk&logoColor=F89820)
+![C++](https://img.shields.io/badge/C%2B%2B-171421?style=for-the-badge&logo=cplusplus&logoColor=659AD2)
+![C sharp](https://img.shields.io/badge/C%23-171421?style=for-the-badge&logo=dotnet&logoColor=B9A6FF)
+![Lua / Luau](https://img.shields.io/badge/Lua%20%2F%20Luau-171421?style=for-the-badge&logo=lua&logoColor=AAA0FF)
 
 </div>
 
-## About
+### Web & development tools
 
-I'm **Oui**. I build and improve practical software, explore AI-assisted development, and help open-source projects grow. I enjoy turning rough ideas into working products, testing what matters, and making developer workflows easier to use.
-
-## What I build
-
-| Area | Focus |
-| --- | --- |
-| **AI tooling** | Agent-driven development, orchestration, and better developer experiences |
-| **Automation** | Useful workflows, browser extensions, integrations, and task management |
-| **Web products** | Product experiments, dashboards, and lightweight SaaS tools |
-| **Game development** | Prototyping gameplay and interactive experiences |
-
-## Open-source projects
-
-| Project | My focus | Links |
-| --- | --- | --- |
-| **Moly** | Product testing, contributor coordination, feedback, and community growth | [Upstream](https://github.com/molylab/moly) · [My fork](https://github.com/Oui124/moly) |
-| **Open Steps** | Developer experience, community outreach, and open-source growth | [Upstream](https://github.com/kharmanskyi/open-steps) · [Website](https://opensteps.ai) · [My fork](https://github.com/Oui124/open-steps) |
-
-## Tools & technologies
-
-`TypeScript` · `JavaScript` · `React` · `Node.js` · `Electron` · `Git` · `GitHub`
-
-AI-assisted workflows with coding agents, testing, and automation.
+![HTML5](https://img.shields.io/badge/HTML5-171421?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-171421?style=flat-square&logo=css&logoColor=7B9CFF)
+![React](https://img.shields.io/badge/React-171421?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-171421?style=flat-square&logo=nodedotjs&logoColor=87C65C)
+![Electron](https://img.shields.io/badge/Electron-171421?style=flat-square&logo=electron&logoColor=9FEAF9)
+![Git](https://img.shields.io/badge/Git-171421?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-171421?style=flat-square&logo=github&logoColor=B9A6FF)
 
 ---
 
